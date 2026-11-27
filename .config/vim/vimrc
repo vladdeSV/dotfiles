@@ -16,6 +16,7 @@ set number
 set numberwidth=4
 set scrolloff=3
 set wrap
+set ignorecase
 set smartcase
 set hlsearch
 set incsearch
