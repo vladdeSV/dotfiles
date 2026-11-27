@@ -101,7 +101,7 @@ Plug 'fatih/vim-go', { 'for': 'go' } " golang advanced syntax+lsp
 call plug#end()
 
 " dim highlight of trailing whitespace
-hi ExtraWhitespace ctermbg=7
+let g:better_whitespace_ctermcolor = 7
 
 " git gutter
 hi SignColumn ctermbg=none
