@@ -1,8 +1,7 @@
+set encoding=utf-8
 language en_US.UTF-8
 syntax on
 filetype plugin indent on
-set nocompatible
-set encoding=utf-8
 
 let mapleader = ","
 
