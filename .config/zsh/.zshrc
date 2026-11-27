@@ -57,7 +57,7 @@ is_installed() {
 }
 
 if is_installed eza; then
-  alias ls='eza -a'
+  alias ls='eza -1a'
   alias ll='eza -la'
   alias tree="eza --tree"
 fi
