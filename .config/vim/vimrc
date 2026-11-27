@@ -90,7 +90,6 @@ Plug 'phelipetls/vim-hugo' " for hugo page
 Plug 'terryma/vim-expand-region' " expands
 Plug 'junegunn/vim-peekaboo' " in register
 Plug 'preservim/nerdtree' " files explorer
-Plug 'fatih/vim-go' " go syntax highlights
 Plug 'skywind3000/asyncrun.vim' " run cmds
 Plug 'd2lang/d2-vim' " d2lang highlighting
 
@@ -117,19 +116,6 @@ nmap ghu <Plug>(GitGutterUndoHunk)
 nmap gh. <Plug>(GitGutterNextHunk)
 nmap gh, <Plug>(GitGutterPrevHunk)
 nmap ghl :GitGutterLineHighlightsToggle<CR>
-
-" go
-autocmd CompleteDone *.go
-  \ if get(v:completed_item, 'kind', '') ==# 'f' && getline('.')[col('.') - 1] != '('
-  \ | let s:sig = get(v:completed_item, 'info', get(v:completed_item, 'menu', ''))
-  \ | let s:has_args = s:sig =~# '(\w'
-  \ | call feedkeys(s:has_args ? "()\<Left>" : "()", "n")
-  \ | unlet s:sig s:has_args
-  \ | endif
-autocmd TextChangedI *.go
-  \ if getline('.')[col('.') - 2] ==# '.' |
-  \   call feedkeys("\<C-x>\<C-o>", 'n') |
-  \ endif
 
 " go
 autocmd CompleteDone *.go
