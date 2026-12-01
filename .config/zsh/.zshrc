@@ -15,6 +15,7 @@ fi
 typeset -gaU fpath=("$ZDOTDIR/functions" "~/.local/share/zsh/site-functions" $fpath)
 autoload git_prompt_info suspended_jobs toggle_suspend open_prev_suspended tmp clear_screen
 setopt prompt_subst interactive_comments hist_ignore_space hist_reduce_blanks hist_ignore_dups no_nomatch no_bang_hist extended_history no_inc_append_history no_share_history
+unsetopt share_history
 
 PROMPT='%F{12}%1~%f'
 PROMPT+='$(git_prompt_info)'
