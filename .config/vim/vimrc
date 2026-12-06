@@ -72,9 +72,9 @@ inoremap <expr> <Up>   pumvisible() ? "\<Up>"   : "\<C-o>gk"
 inoremap <expr> <C-Space> empty(&omnifunc) ? "\<C-x>\<C-n>" : "\<C-x>\<C-o>"
 imap <C-@> <C-Space>
 
-" if i yank to clipboard and then suspend vim, i can't paste in the terminal's cli
+" if i yank to clipboard and then suspend vim, i can't paste elsewhere
 " workaround: new session of wl-copy if exists (on my non-wayland systems, i pray)
-if executable('wl-copy')
+if !empty($WAYLAND_DISPLAY) && executable('wl-copy')
   autocmd TextYankPost * if v:event.regname == '+' | call system('setsid wl-copy', join(v:event.regcontents, "\n")) | endif
 endif
 
