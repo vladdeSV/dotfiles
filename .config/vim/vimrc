@@ -79,7 +79,7 @@ if !empty($WAYLAND_DISPLAY) && executable('wl-copy')
 endif
 
 " plugin
-call plug#begin(split(&runtimepath, ',')[0] . '/plugged')
+call plug#begin(expand('<sfile>:p:h') . '/plugged')
 
 Plug 'tpope/vim-sensible' " insane default
 Plug 'tpope/vim-fugitive' " use git in vim
