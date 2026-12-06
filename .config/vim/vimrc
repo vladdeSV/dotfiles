@@ -114,7 +114,7 @@ nmap ghs <Plug>(GitGutterStageHunk)
 nmap ghu <Plug>(GitGutterUndoHunk)
 nmap gh. <Plug>(GitGutterNextHunk)
 nmap gh, <Plug>(GitGutterPrevHunk)
-nmap ghl :GitGutterLineHighlightsToggle<CR>
+noremap ghl <Cmd>GitGutterLineHighlightsToggle<CR>
 
 " go
 autocmd CompleteDone *.go
