@@ -29,7 +29,7 @@ autocmd User LspSetup call g:LspAddServer([
   \ },
   \ #{
   \   name: 'sourcekit-lsp',
-  \   filetype: ['swift', 'c', 'cpp', 'objc', 'objcpp'],
+  \   filetype: ['swift', 'objc', 'objcpp'],
   \   path: 'sourcekit-lsp',
   \   args: [],
   \   rootmarkers: ['Package.swift', '.git']
