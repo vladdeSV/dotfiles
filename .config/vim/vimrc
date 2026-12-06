@@ -59,7 +59,7 @@ hi SpecialKey ctermfg=238
 hi StatusLine cterm=none ctermfg=0 ctermbg=12
 
 " ignore just a q press. h*ck i dislike this command...
-map q <Nop>
+nnoremap q <Nop>
 " yank to clipboard
 vnoremap <leader>y "+y
 " move through softlines (based on https://stackoverflow.com/a/21000307), but
