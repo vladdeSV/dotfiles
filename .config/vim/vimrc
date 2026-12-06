@@ -1,5 +1,5 @@
 set encoding=utf-8
-language en_US.UTF-8
+language messages C
 syntax on
 filetype plugin indent on
 
