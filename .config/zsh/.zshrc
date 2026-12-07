@@ -109,4 +109,8 @@ if [ -s "$HOME/.local/share/swiftly/env.sh" ]; then
   source "$HOME/.local/share/swiftly/env.sh"
 fi
 
+if is_installed go; then
+  path+=("$(go env GOPATH)/bin")
+fi
+
 [ -s "$ZDOTDIR/local.zsh" ] && source "$ZDOTDIR/local.zsh"
