@@ -114,18 +114,5 @@ nmap gh. <Plug>(GitGutterNextHunk)
 nmap gh, <Plug>(GitGutterPrevHunk)
 nnoremap ghl <Cmd>GitGutterLineHighlightsToggle<CR>
 
-" go
-autocmd CompleteDone *.go
-  \ if get(v:completed_item, 'kind', '') ==# 'f' && getline('.')[col('.') - 1] != '('
-  \ | let s:sig = get(v:completed_item, 'info', get(v:completed_item, 'menu', ''))
-  \ | let s:has_args = s:sig =~# '(\w'
-  \ | call feedkeys(s:has_args ? "()\<Left>" : "()", "n")
-  \ | unlet s:sig s:has_args
-  \ | endif
-autocmd TextChangedI *.go
-  \ if getline('.')[col('.') - 2] ==# '.' |
-  \   call feedkeys("\<C-x>\<C-o>", 'n') |
-  \ endif
-
 " klog
 autocmd BufRead,BufNewFile *.klg set filetype=klog
