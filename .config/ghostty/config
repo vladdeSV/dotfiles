@@ -1,4 +1,6 @@
 theme = Ayu
+cursor-color = cell-foreground
+cursor-text = cell-background
 
 font-family = "Isokley Mono"
 font-size = 12
