@@ -1,3 +1,6 @@
+" go auto-formats my code, so i don't need to know
+set nolist nowrap
+
 " open completion menu (omnifunc) when typing a dot character
 inoremap <buffer> . .<C-x><C-o>
 "        -------- only when in a buffer? what else could we be in? ANSWER:
