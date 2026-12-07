@@ -55,6 +55,8 @@ hi TabLineSel cterm=underline,reverse ctermbg=none ctermfg=none
 hi Folded ctermfg=7 ctermbg=0
 hi FoldColumn ctermbg=0
 hi SpecialKey ctermfg=238
+" matching parens
+hi MatchParen ctermfg=3 ctermbg=238
 " highlight current selected window
 hi StatusLine cterm=none ctermfg=0 ctermbg=12
 
@@ -91,6 +93,7 @@ Plug 'terryma/vim-expand-region' " expands
 Plug 'junegunn/vim-peekaboo' " in register
 Plug 'skywind3000/asyncrun.vim' " run cmds
 Plug 'd2lang/d2-vim' " d2lang highlighting
+Plug 'mg979/vim-visual-multi' " multiple |
 
 Plug 'keith/swift.vim', { 'for': 'swift' } " modern swift for vim
 Plug 'fatih/vim-go', { 'for': 'go' } " golang advanced syntax+lsp
