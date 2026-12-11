@@ -38,4 +38,5 @@ endfunction
 augroup ftplugin_go
   autocmd! * <buffer>
   autocmd CompleteDone <buffer> call s:AddParens()
+  autocmd BufWritePre <buffer> silent! LspFormat
 augroup END
