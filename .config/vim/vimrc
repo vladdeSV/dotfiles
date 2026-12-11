@@ -59,6 +59,7 @@ hi SpecialKey ctermfg=238
 hi MatchParen ctermfg=3 ctermbg=238
 " highlight current selected window
 hi StatusLine cterm=none ctermfg=0 ctermbg=12
+hi SpellBad ctermfg=9 ctermbg=none
 
 " ignore just a q press. h*ck i dislike this command...
 nnoremap q <Nop>
