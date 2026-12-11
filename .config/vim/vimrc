@@ -108,7 +108,7 @@ call plug#end()
 let g:go_auto_type_info = 1
 
 " dim highlight of trailing whitespace
-let g:better_whitespace_ctermcolor = 7
+let g:better_whitespace_ctermcolor = 0
 
 " git gutter
 autocmd BufWritePost * GitGutter
