@@ -37,6 +37,7 @@ bindkey '^[[3~'   delete-char
 bindkey '^H'      backward-kill-word
 bindkey '^?'      backward-delete-char
 bindkey '^H'      backward-delete-char
+bindkey '\e\e'    kill-whole-line
 
 export GPG_TTY=$(tty)
 
