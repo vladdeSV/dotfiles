@@ -111,18 +111,20 @@ let g:go_auto_type_info = 1
 let g:better_whitespace_ctermcolor = 7
 
 " git gutter
+autocmd BufWritePost * GitGutter
 hi SignColumn ctermbg=none
 hi GitGutterAdd    ctermfg=2
 hi GitGutterChange ctermfg=3
 hi GitGutterDelete ctermfg=1
 let g:gitgutter_map_keys = 0
 let g:gitgutter_set_sign_backgrounds = 1
-nmap ghp <Plug>(GitGutterPreviewHunk)
-nmap ghs <Plug>(GitGutterStageHunk)
-nmap ghu <Plug>(GitGutterUndoHunk)
-nmap gh. <Plug>(GitGutterNextHunk)
-nmap gh, <Plug>(GitGutterPrevHunk)
-nnoremap ghl <Cmd>GitGutterLineHighlightsToggle<CR>
+nmap <leader>hp <Plug>(GitGutterPreviewHunk)
+nmap <leader>hs <Plug>(GitGutterStageHunk)
+vmap <leader>hs <Plug>(GitGutterStageHunk)
+nmap <leader>hu <Plug>(GitGutterUndoHunk)
+nmap <leader>h, <Plug>(GitGutterPrevHunk)
+nmap <leader>h. <Plug>(GitGutterNextHunk)
+nnoremap <leader>hl <Cmd>GitGutterLineHighlightsToggle<CR>
 
 " klog
 autocmd BufRead,BufNewFile *.klg set filetype=klog
