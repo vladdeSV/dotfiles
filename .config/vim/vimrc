@@ -100,7 +100,6 @@ Plug 'd2lang/d2-vim' " d2lang highlighting
 Plug 'mg979/vim-visual-multi' " multiple |
 
 Plug 'keith/swift.vim', { 'for': 'swift' } " modern swift for vim
-Plug 'fatih/vim-go', { 'for': 'go' } " golang advanced syntax+lsp
 
 call plug#end()
 
