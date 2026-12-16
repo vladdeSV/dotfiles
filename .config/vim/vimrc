@@ -69,6 +69,10 @@ vnoremap <leader>y "+y
 nnoremap <leader>v <Cmd>split<CR>
 nnoremap <leader>vv <Cmd>vsplit<CR>
 nnoremap <leader>V <Cmd>execute 'wincmd' (winlayout()[0] ==# 'row' ? 'K' : 'H')<CR>
+" tabs
+nnoremap <leader>t, <Cmd>tabNext<CR>
+nnoremap <leader>t. <Cmd>tabnext<CR>
+nnoremap <leader>tn <Cmd>tabnew<CR>
 " move through softlines (based on https://stackoverflow.com/a/21000307), but
 " only when popup is not visible
 nnoremap <expr> <Down> pumvisible() ? "\<Down>" : (v:count ? 'j' : 'gj')
