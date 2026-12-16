@@ -32,6 +32,8 @@ set list
 set listchars=tab:⎸\ ,trail:·
 set completeopt=menuone,noinsert,popup
 set completepopup=border:off " ,highlight:PmenuSel
+set splitbelow
+set splitright
 let &t_SI = "\e[6 q"
 let &t_EI = "\e[2 q"
 let &t_ti ..= "\e[2 q"
