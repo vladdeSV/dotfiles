@@ -63,6 +63,8 @@ hi SpellBad ctermfg=9 ctermbg=none
 
 " ignore just a q press. h*ck i dislike this command...
 nnoremap q <Nop>
+" lazy finger :W (taken from https://superuser.com/a/1060644)
+command! -bar -nargs=* -complete=file -range=% -bang W <line1>,<line2>write<bang> <args>
 " yank to clipboard
 vnoremap <leader>y "+y
 " quick split
